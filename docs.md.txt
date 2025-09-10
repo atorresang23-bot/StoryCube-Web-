@@ -1,0 +1,48 @@
+- Funciones y estilos: 
+
+Math.random(): devuelve un número aleatorio decimal. 
+
+Math.random() * caras.length: devuelve el producto del número aleatorio obtenido con la función anterior x el número de elementos de un arreglo, obteniendo un número decimal en el rango de las posiciones del arreglo.
+
+Math.floor(Math.random() * caras.length): el decimal obtenido en la operación previa se pasa como argumento, y se devuelve dicho valor redondeado al entero inferior más cercano. Dicho entero representa a una de las posiciones del arreglo. 
+
+"display: flex" : crea una flexible layout structure, para alinear las cajas de las caras y el botón 
+
+width: define el ancho de las caras 
+
+height: define el alto de las caras 
+
+"object-fit: contain": logra que las imágenes dentro de un contenedor abarquen todo el ancho o todo el alto del mismo, manteniendo las proporciones originales (sin estirarse ni encogerse). 
+
+
+- Algoritmo para la resolución del problema: 
+
+Crear 1 arreglo principal
+	Crear 3 sub-arreglos dentro del arreglo principal (cada uno representa a un dado)
+		Crear 3 objetos para cada sub-arreglo
+			Crear 3 propiedades para cada objeto: 
+				imagen (imagen del personaje)
+				historia(fragmento de texto)
+				resistencia (valor numérico de resistencia a ser comparada con los otros)
+				nombre (identificador del personaje)
+
+Crear Función rollDice()
+	Obtener el objeto (personaje) de cada dado, de manera aleatoria, y almacenarlos en variables
+	Asignar su imagen correspondiente a los objetos seleccionados en cada dado
+	Juntar los fragmentos de historia (atributo historia) de cada objeto seleccionado
+	Comparar el valor del atributo resistencia de cada objeto, y determinar el de mayor resistencia
+	Crear el mensaje saliente, juntando la historia + personaje con mayor resistencia 
+	Insertar el mensaje saliente en HTML 
+
+
+
+
+CONCLUSIÓN: 
+Esta página web tiene un diseño y funcionamiento que, al construirse, me hacen poner en práctica la lógica del posicionamiento y formato de las estructuras que desarrollan el producto que usuario ha de visualizar, y con el que ha de interactuar. Estilos como "display: flex" y "object-fit: contain", son herramientas muy útiles para entregar un resultado adaptativo. Y justo eso se requiere para alcanzar una experiencia de usuario mínimamente aceptable. Aunado a esto, las funciones de math.random() y math.floor() me enseñaron a jugar con números que son necesarios para llevar a cabo procesos de selección altamente requeridos en variedad de páginas/sitios/aplicaciones web. 
+	
+	
+	
+
+
+
+

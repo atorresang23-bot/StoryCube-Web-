@@ -1,0 +1,22 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!--IMPORTAR CSS desde un archivo externo-->
+  <link rel="stylesheet" href="style.css">
+  <title>Story Cube Generator</title>
+</head>
+<body>
+  <div id="storyCube">
+     <div class="face" id="face1"><img src="imgs/Imagen predeterminada.jpg" alt="Dado 1"></div>
+    <div class="face" id="face2"><img src="imgs/Imagen del centro.jpg" alt="Dado 2"></div>
+    <div class="face" id="face3"><img src="imgs/Imagen predeterminada.jpg" alt="Dado 3"></div>
+  </div>
+  <button onclick="rollDice()"><strong>Lanzar</strong></button>
+  <div id="storyGenerada"></div>
+  <!--IMPORTAR JS desde un archivo externo-->
+  <script src="script.js"></script>
+</body>
+</html>
